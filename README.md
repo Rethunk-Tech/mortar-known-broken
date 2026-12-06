@@ -25,7 +25,7 @@ How to add an entry, which fields are required, and what merge publishes are in 
 ## Highlights
 
 - One JSON file per game in `lists/`, each with a `through` version and a reason sentence per entry
-- `scripts/check-schema.sh` (the `gate` target in `.gate.toml`) rejects a list Mortar would drop, including duplicate ids
+- `scripts/check-schema.sh` (the `schema` gate in `.gate.toml`) rejects a list Mortar would drop, including duplicate ids
 - A push to `main` that changes `lists/*.json` signs the file with the `MORTAR_UPDATE_KEY` secret and uploads `<game>.json`, `.sig`, and `.v2.sig` to the `lists` release
 
 ## Documentation
