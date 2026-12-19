@@ -3,6 +3,7 @@
 # Mortar's decoder lives in an internal package another module cannot import, so its rules are ported here.
 set -e
 if [ "$#" -eq 0 ]; then
+  cd "$(dirname "$0")/.."
   set -- lists/*.json
 fi
 for f in "$@"; do
